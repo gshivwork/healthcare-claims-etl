@@ -1,0 +1,67 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+
+# Data files - ALL extensions
+Data/raw/*.csv
+Data/raw/*.json
+Data/raw/*.xlsx
+Data/raw/*.xls
+Data/processed/*.pkl
+Data/warehouse/*.csv
+
+# Also block these at root level in case they're misplaced
+*.csv
+*.pkl
+*.json
+**/*.csv
+!requirements.txt  # But keep requirements.txt
+
+# Keep directory structure but ignore contents
+!Data/raw/.gitkeep
+!Data/processed/.gitkeep
+!Data/warehouse/.gitkeep
+
+# Tableau
+*.twb
+*.twbx
+*.hyper
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Database
+*.db
+*.sqlite
